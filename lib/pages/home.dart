@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:app/widgets/animated.dart';
 
 class Home extends StatelessWidget {
   const Home({super.key});
@@ -20,6 +21,8 @@ class Home extends StatelessWidget {
                 const GridViewWidget(),
                 Divider(),
                 const OrientationBuilderWidget(),
+                Divider(),
+                const AnimatedContainerWidget(),
               ],
             ),
           ),
