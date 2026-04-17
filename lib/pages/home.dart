@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:app/widgets/animated.dart';
+import 'package:app/widgets/animated_cross.dart';
 
 class Home extends StatelessWidget {
   const Home({super.key});
@@ -23,6 +24,8 @@ class Home extends StatelessWidget {
                 const OrientationBuilderWidget(),
                 Divider(),
                 const AnimatedContainerWidget(),
+                Divider(),
+                const AnimateCrossFadeWidget(),
               ],
             ),
           ),
