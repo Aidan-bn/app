@@ -56,8 +56,8 @@ class OrientationLayoutWidget extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    Orientation _orientation = MediaQuery.of(context).orientation;
-    return _orientation == Orientation.portrait
+    Orientation orientation = MediaQuery.of(context).orientation;
+    return orientation == Orientation.portrait
         ? Container(
             alignment: Alignment.center,
             color: Colors.blue,
@@ -78,11 +78,11 @@ class GridViewWidget extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    Orientation _orientation = MediaQuery.of(context).orientation;
+    Orientation orientation = MediaQuery.of(context).orientation;
     return GridView.count(
       shrinkWrap: true,
       physics: NeverScrollableScrollPhysics(),
-      crossAxisCount: _orientation == Orientation.portrait ? 2 : 4,
+      crossAxisCount: orientation == Orientation.portrait ? 2 : 4,
       childAspectRatio: 5.0,
       children: List.generate(10, (int index) {
         return Text('Grid $index', textAlign: TextAlign.center);
