@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:app/widgets/animated.dart';
 import 'package:app/widgets/animated_cross.dart';
 import 'package:app/widgets/animated_opacity.dart';
+// import 'package:app/widgets/animated_baloon.dart';
 
 class Home extends StatelessWidget {
   const Home({super.key});
@@ -30,6 +31,8 @@ class Home extends StatelessWidget {
                 Divider(),
                 const AnimatedOpacityWidget(),
                 Divider(),
+                // const AnimatedBalloonWidget(),
+                Divider()
               ],
             ),
           ),

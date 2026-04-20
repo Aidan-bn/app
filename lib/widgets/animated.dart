@@ -9,7 +9,7 @@ class AnimatedContainerWidget extends StatefulWidget {
 }
 
 class _AnimatedContainerWidgetState extends State<AnimatedContainerWidget> {
-  double _height = 100.0;
+  final double _height = 100.0;
   double _width = 100.0;
   void _increaseWidth() {
     setState(() {
