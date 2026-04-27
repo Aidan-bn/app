@@ -3,6 +3,8 @@ import 'package:app/widgets/animated.dart';
 import 'package:app/widgets/animated_cross.dart';
 import 'package:app/widgets/animated_opacity.dart';
 // import 'package:app/widgets/animated_baloon.dart';
+//import 'package:app/pages/about.dart';
+import 'package:app/pages/gridview.dart';
 
 class Home extends StatelessWidget {
   const Home({super.key});
@@ -12,28 +14,32 @@ class Home extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(title: const Text('Home')),
       body: SafeArea(
-        child: SingleChildScrollView(
-          child: Padding(
-            padding: EdgeInsets.all(16.0),
-            child: Column(
-              children: <Widget>[
-                const OrientationLayoutIconsWidget(),
-                Divider(),
-                const OrientationLayoutWidget(),
-                Divider(),
-                const GridViewWidget(),
-                Divider(),
-                const OrientationBuilderWidget(),
-                Divider(),
-                const AnimatedContainerWidget(),
-                Divider(),
-                const AnimateCrossFadeWidget(),
-                Divider(),
-                const AnimatedOpacityWidget(),
-                Divider(),
-                // const AnimatedBalloonWidget(),
-                Divider()
-              ],
+        child: Padding(
+          padding: EdgeInsets.all(16.0),
+          child: SingleChildScrollView(
+            child: Padding(
+              padding: EdgeInsets.all(16.0),
+              child: Column(
+                children: <Widget>[
+                  const OrientationLayoutIconsWidget(),
+                  Divider(),
+                  const OrientationLayoutWidget(),
+                  Divider(),
+                  const GridViewWidget(),
+                  Divider(),
+                  const OrientationBuilderWidget(),
+                  Divider(),
+                  const AnimatedContainerWidget(),
+                  Divider(),
+                  const AnimateCrossFadeWidget(),
+                  Divider(),
+                  const AnimatedOpacityWidget(),
+                  Divider(),
+                  // const AnimatedBalloonWidget(),
+                  const GridViewBuildWidget(),
+                  Divider(),
+                ],
+              ),
             ),
           ),
         ),
